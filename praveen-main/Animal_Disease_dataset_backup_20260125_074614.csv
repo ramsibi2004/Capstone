@@ -1,0 +1,330 @@
+AnimalName,symptoms1,symptoms2,symptoms3,symptoms4,symptoms5,Dangerous,Disease
+Dog,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Parvovirus
+Dog,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Parvovirus
+Dog,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Parvovirus
+Dog,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Parvovirus
+Dog,Cough,Nasal discharge,Sneezing,Fever,Loss of appetite,Yes,Distemper
+Dog,Cough,Nasal discharge,Sneezing,Fever,Loss of appetite,Yes,Distemper
+Dog,Cough,Nasal discharge,Sneezing,Fever,Loss of appetite,Yes,Distemper
+Dog,Cough,Nasal discharge,Sneezing,Fever,Loss of appetite,Yes,Distemper
+Dog,Itching,Red skin,Hair loss,Scabbing,Flaking,No,Mange
+Dog,Itching,Red skin,Hair loss,Scabbing,Flaking,No,Mange
+Dog,Itching,Red skin,Hair loss,Scabbing,Flaking,No,Mange
+Dog,Red patches,Circular lesions,Hair loss,Scaling,Clear center,No,Ringworm
+Dog,Red patches,Circular lesions,Hair loss,Scaling,Clear center,No,Ringworm
+Dog,Red patches,Circular lesions,Hair loss,Scaling,Clear center,No,Ringworm
+Dog,Vomiting,Diarrhea,Abdominal pain,Loss of appetite,Lethargy,No,Gastroenteritis
+Dog,Vomiting,Diarrhea,Abdominal pain,Loss of appetite,Lethargy,No,Gastroenteritis
+Dog,Vomiting,Diarrhea,Abdominal pain,Loss of appetite,Lethargy,No,Gastroenteritis
+Dog,Difficulty breathing,Cough,Exercise intolerance,Fatigue,Wheezing,Yes,Pneumonia
+Dog,Difficulty breathing,Cough,Exercise intolerance,Fatigue,Wheezing,Yes,Pneumonia
+Dog,Difficulty breathing,Cough,Exercise intolerance,Fatigue,Wheezing,Yes,Pneumonia
+Dog,Increased urination,Increased thirst,Weight loss,Fatigue,Acetone breath,Yes,Diabetes
+Dog,Increased urination,Increased thirst,Weight loss,Fatigue,Acetone breath,Yes,Diabetes
+Dog,Increased urination,Increased thirst,Weight loss,Fatigue,Acetone breath,Yes,Diabetes
+Dog,Swollen joints,Lameness,Pain,Stiffness,Difficulty walking,No,Arthritis
+Dog,Swollen joints,Lameness,Pain,Stiffness,Difficulty walking,No,Arthritis
+Dog,Swollen joints,Lameness,Pain,Stiffness,Difficulty walking,No,Arthritis
+Dog,Pale gums,Weakness,Lethargy,Rapid breathing,Pale mucous membranes,Yes,Anemia
+Dog,Pale gums,Weakness,Lethargy,Rapid breathing,Pale mucous membranes,Yes,Anemia
+Dog,Pale gums,Weakness,Lethargy,Rapid breathing,Pale mucous membranes,Yes,Anemia
+Dog,Itching,Redness,Swelling,Hives,Scratching,No,Allergic Reaction
+Dog,Itching,Redness,Swelling,Hives,Scratching,No,Allergic Reaction
+Dog,Pustules,Red bumps,Crusting,Discharge,Itching,No,Pyoderma
+Dog,Pustules,Red bumps,Crusting,Discharge,Itching,No,Pyoderma
+Dog,Pustules,Red bumps,Crusting,Discharge,Itching,No,Pyoderma
+Dog,Yellow skin,Yellow gums,Lethargy,Vomiting,Pale stool,Yes,Jaundice
+Dog,Yellow skin,Yellow gums,Lethargy,Vomiting,Pale stool,Yes,Jaundice
+Dog,Yellow skin,Yellow gums,Lethargy,Vomiting,Pale stool,Yes,Jaundice
+Dog,Open sore,Bleeding,Infection,Swelling,Pain,No,Wound
+Dog,Open sore,Bleeding,Infection,Swelling,Pain,No,Wound
+Dog,Dry itchy skin,Flaking,Dull coat,Scaling,Scratching,No,Dry Skin
+Dog,Dry itchy skin,Flaking,Dull coat,Scaling,Scratching,No,Dry Skin
+Dog,Cough,Runny nose,Sneezing,Mild fever,Lethargy,No,Upper Respiratory Infection
+Dog,Cough,Runny nose,Sneezing,Mild fever,Lethargy,No,Upper Respiratory Infection
+Cat,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Leukemia
+Cat,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Leukemia
+Cat,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Leukemia
+Cat,Itching,Red skin,Hair loss,Scabbing,Flaking,No,Mange
+Cat,Itching,Red skin,Hair loss,Scabbing,Flaking,No,Mange
+Cat,Itching,Red skin,Hair loss,Scabbing,Flaking,No,Mange
+Cat,Red patches,Circular lesions,Hair loss,Scaling,Clear center,No,Ringworm
+Cat,Red patches,Circular lesions,Hair loss,Scaling,Clear center,No,Ringworm
+Cat,Red patches,Circular lesions,Hair loss,Scaling,Clear center,No,Ringworm
+Cat,Cough,Wheezing,Difficulty breathing,Lethargy,Loss of appetite,No,Asthma
+Cat,Cough,Wheezing,Difficulty breathing,Lethargy,Loss of appetite,No,Asthma
+Cat,Cough,Wheezing,Difficulty breathing,Lethargy,Loss of appetite,No,Asthma
+Cat,Vomiting,Diarrhea,Weight loss,Loss of appetite,Abdominal pain,No,Gastroenteritis
+Cat,Vomiting,Diarrhea,Weight loss,Loss of appetite,Abdominal pain,No,Gastroenteritis
+Cat,Yellow skin,Yellow eyes,Lethargy,Vomiting,Pale stool,Yes,Jaundice
+Cat,Yellow skin,Yellow eyes,Lethargy,Vomiting,Pale stool,Yes,Jaundice
+Cat,Yellow skin,Yellow eyes,Lethargy,Vomiting,Pale stool,Yes,Jaundice
+Cat,Increased thirst,Increased urination,Weight loss,Lethargy,Acetone breath,Yes,Diabetes
+Cat,Increased thirst,Increased urination,Weight loss,Lethargy,Acetone breath,Yes,Diabetes
+Cat,Pale gums,Weakness,Lethargy,Rapid breathing,Pale eyes,Yes,Anemia
+Cat,Pale gums,Weakness,Lethargy,Rapid breathing,Pale eyes,Yes,Anemia
+Cat,Pale gums,Weakness,Lethargy,Rapid breathing,Pale eyes,Yes,Anemia
+Cattle,Fever,Listlessness,Loss of appetite,Reduced milk,Cough,Yes,Tuberculosis
+Cattle,Fever,Listlessness,Loss of appetite,Reduced milk,Cough,Yes,Tuberculosis
+Cattle,Fever,Listlessness,Loss of appetite,Reduced milk,Cough,Yes,Tuberculosis
+Cattle,Lameness,Joint swelling,Heat around joints,Pain,Reluctance to move,No,Arthritis
+Cattle,Lameness,Joint swelling,Heat around joints,Pain,Reluctance to move,No,Arthritis
+Cattle,Lameness,Joint swelling,Heat around joints,Pain,Reluctance to move,No,Arthritis
+Cattle,Diarrhea,Blood in stool,Fever,Weight loss,Dehydration,Yes,Viral Diarrhea
+Cattle,Diarrhea,Blood in stool,Fever,Weight loss,Dehydration,Yes,Viral Diarrhea
+Cattle,Diarrhea,Blood in stool,Fever,Weight loss,Dehydration,Yes,Viral Diarrhea
+Cattle,Nasal discharge,Cough,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Cattle,Nasal discharge,Cough,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Cattle,Yellow eyes,Yellow skin,Lethargy,Anorexia,Pale mucous,Yes,Jaundice
+Cattle,Yellow eyes,Yellow skin,Lethargy,Anorexia,Pale mucous,Yes,Jaundice
+Cattle,Yellow eyes,Yellow skin,Lethargy,Anorexia,Pale mucous,Yes,Jaundice
+Cattle,Pale mucous,Weakness,Lethargy,Reduced milk,Tachycardia,Yes,Anemia
+Cattle,Pale mucous,Weakness,Lethargy,Reduced milk,Tachycardia,Yes,Anemia
+Cattle,Swelling in udder,Heat in udder,Hard udder,Milk clots,Fever,No,Mastitis
+Cattle,Swelling in udder,Heat in udder,Hard udder,Milk clots,Fever,No,Mastitis
+Cattle,Swelling in udder,Heat in udder,Hard udder,Milk clots,Fever,No,Mastitis
+Horse,Cough,Nasal discharge,Fever,Loss of appetite,Lethargy,No,Respiratory Infection
+Horse,Cough,Nasal discharge,Fever,Loss of appetite,Lethargy,No,Respiratory Infection
+Horse,Cough,Nasal discharge,Fever,Loss of appetite,Lethargy,No,Respiratory Infection
+Horse,Lameness,Joint swelling,Heat around joints,Pain,Stiffness,No,Arthritis
+Horse,Lameness,Joint swelling,Heat around joints,Pain,Stiffness,No,Arthritis
+Horse,Lameness,Joint swelling,Heat around joints,Pain,Stiffness,No,Arthritis
+Horse,Diarrhea,Abdominal pain,Dehydration,Weight loss,Lethargy,No,Colitis
+Horse,Diarrhea,Abdominal pain,Dehydration,Weight loss,Lethargy,No,Colitis
+Horse,Yellow mucous,Yellow skin,Lethargy,Reduced feed intake,Pale stool,Yes,Jaundice
+Horse,Yellow mucous,Yellow skin,Lethargy,Reduced feed intake,Pale stool,Yes,Jaundice
+Horse,Yellow mucous,Yellow skin,Lethargy,Reduced feed intake,Pale stool,Yes,Jaundice
+Horse,Itching,Red skin,Hair loss,Scaling,Excoriation,No,Skin Infection
+Horse,Itching,Red skin,Hair loss,Scaling,Excoriation,No,Skin Infection
+Horse,Pale mucous,Weakness,Lethargy,Poor performance,Pale gums,Yes,Anemia
+Horse,Pale mucous,Weakness,Lethargy,Poor performance,Pale gums,Yes,Anemia
+Pig,Fever,Loss of appetite,Lethargy,Cough,Respiratory distress,Yes,Respiratory Disease
+Pig,Fever,Loss of appetite,Lethargy,Cough,Respiratory distress,Yes,Respiratory Disease
+Pig,Fever,Loss of appetite,Lethargy,Cough,Respiratory distress,Yes,Respiratory Disease
+Pig,Diarrhea,Vomiting,Dehydration,Weight loss,Lethargy,Yes,Fever
+Pig,Diarrhea,Vomiting,Dehydration,Weight loss,Lethargy,Yes,Fever
+Pig,Diarrhea,Vomiting,Dehydration,Weight loss,Lethargy,Yes,Fever
+Pig,Itching,Red skin,Hair loss,Scabbing,Excoriation,No,Mange
+Pig,Itching,Red skin,Hair loss,Scabbing,Excoriation,No,Mange
+Sheep,Cough,Nasal discharge,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Sheep,Cough,Nasal discharge,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Sheep,Cough,Nasal discharge,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Sheep,Lameness,Joint swelling,Pain,Stiffness,Reluctance to walk,No,Arthritis
+Sheep,Lameness,Joint swelling,Pain,Stiffness,Reluctance to walk,No,Arthritis
+Sheep,Lameness,Joint swelling,Pain,Stiffness,Reluctance to walk,No,Arthritis
+Sheep,Diarrhea,Weight loss,Abdominal pain,Dehydration,Lethargy,No,Gastroenteritis
+Sheep,Diarrhea,Weight loss,Abdominal pain,Dehydration,Lethargy,No,Gastroenteritis
+Goat,Cough,Nasal discharge,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Goat,Cough,Nasal discharge,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Goat,Cough,Nasal discharge,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Goat,Diarrhea,Abdominal pain,Weight loss,Dehydration,Lethargy,No,Gastroenteritis
+Goat,Diarrhea,Abdominal pain,Weight loss,Dehydration,Lethargy,No,Gastroenteritis
+Goat,Lameness,Joint swelling,Pain,Heat around joint,Stiffness,No,Arthritis
+Goat,Lameness,Joint swelling,Pain,Heat around joint,Stiffness,No,Arthritis
+Goat,Lameness,Joint swelling,Pain,Heat around joint,Stiffness,No,Arthritis
+Goat,Udder swelling,Heat,Clots in milk,Pain,Fever,No,Mastitis
+Goat,Udder swelling,Heat,Clots in milk,Pain,Fever,No,Mastitis
+Rabbit,Diarrhea,Loss of appetite,Lethargy,Weight loss,Abdominal pain,No,Gastroenteritis
+Rabbit,Diarrhea,Loss of appetite,Lethargy,Weight loss,Abdominal pain,No,Gastroenteritis
+Rabbit,Respiratory wheezing,Difficulty breathing,Nasal discharge,Sneezing,Lethargy,No,Respiratory Infection
+Rabbit,Respiratory wheezing,Difficulty breathing,Nasal discharge,Sneezing,Lethargy,No,Respiratory Infection
+Rabbit,Lethargy,Anorexia,Weight loss,Rough coat,Dehydration,No,Parasitic Infection
+Rabbit,Lethargy,Anorexia,Weight loss,Rough coat,Dehydration,No,Parasitic Infection
+Bird,Difficulty breathing,Wheezing,Ruffled feathers,Lethargy,Anorexia,No,Respiratory Disease
+Bird,Difficulty breathing,Wheezing,Ruffled feathers,Lethargy,Anorexia,No,Respiratory Disease
+Bird,Ruffled feathers,Lethargy,Anorexia,Weight loss,Discharge,No,Avian Flu
+Bird,Ruffled feathers,Lethargy,Anorexia,Weight loss,Discharge,No,Avian Flu
+Snake,Regurgitation,Loss of appetite,Lethargy,Weight loss,Abnormal behavior,No,Digestive Issue
+Snake,Regurgitation,Loss of appetite,Lethargy,Weight loss,Abnormal behavior,No,Digestive Issue
+Snake,Respiratory wheezing,Difficulty breathing,Mucus discharge,Open mouth breathing,Lethargy,No,Respiratory Infection
+Snake,Respiratory wheezing,Difficulty breathing,Mucus discharge,Open mouth breathing,Lethargy,No,Respiratory Infection
+Dog,Cough,Nasal discharge,Sneezing,Fever,Loss of appetite,Yes,Distemper
+Dog,Excessive drooling,Difficulty eating,Jaw swelling,Bad breath,Pain,No,Mouth Infection
+Dog,Itching,Red skin,Hair loss,Scabbing,Flaking,No,Mange
+Dog,Red patches,Circular lesions,Hair loss,Scaling,Clear center,No,Ringworm
+Dog,Vomiting,Diarrhea,Abdominal pain,Loss of appetite,Lethargy,No,Gastroenteritis
+Dog,Difficulty breathing,Cough,Exercise intolerance,Fatigue,Wheezing,Yes,Pneumonia
+Dog,Increased urination,Increased thirst,Weight loss,Fatigue,Acetone breath,Yes,Diabetes
+Dog,Swollen joints,Lameness,Pain,Stiffness,Difficulty walking,No,Arthritis
+Dog,Pale gums,Weakness,Lethargy,Rapid breathing,Pale mucous membranes,Yes,Anemia
+Dog,Itching,Redness,Swelling,Hives,Scratching,No,Allergic Reaction
+Dog,Pustules,Red bumps,Crusting,Discharge,Itching,No,Pyoderma
+Dog,Excessive scratching,Linear burrows,Redness,Intense itching,Excoriation,No,Scabies
+Dog,Yellow skin,Yellow gums,Lethargy,Vomiting,Pale stool,Yes,Jaundice
+Dog,Open sore,Bleeding,Infection,Swelling,Pain,No,Wound
+Dog,Dry itchy skin,Flaking,Dull coat,Scaling,Scratching,No,Dry Skin
+Dog,Cough,Runny nose,Sneezing,Mild fever,Lethargy,No,Upper Respiratory Infection
+Dog,Limping,Joint pain,Swelling,Heat around joint,Reluctance to move,No,Joint Inflammation
+Cat,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Leukemia
+Cat,Itching,Red skin,Hair loss,Scabbing,Flaking,No,Mange
+Cat,Red patches,Circular lesions,Hair loss,Scaling,Clear center,No,Ringworm
+Cat,Cough,Wheezing,Difficulty breathing,Lethargy,Loss of appetite,No,Asthma
+Cat,Vomiting,Diarrhea,Weight loss,Loss of appetite,Abdominal pain,No,Gastroenteritis
+Cat,Yellow skin,Yellow eyes,Lethargy,Vomiting,Pale stool,Yes,Jaundice
+Cat,Increased thirst,Increased urination,Weight loss,Lethargy,Acetone breath,Yes,Diabetes
+Cat,Pale gums,Weakness,Lethargy,Rapid breathing,Pale eyes,Yes,Anemia
+Cat,Excessive drooling,Difficulty eating,Jaw swelling,Bad breath,Pain,No,Mouth Infection
+Cat,Sneezing,Nasal discharge,Eye discharge,Lethargy,Loss of appetite,No,Upper Respiratory Infection
+Cat,Itching,Red skin,Hair loss,Excoriation,Scabbing,No,Scabies
+Cat,Pustules,Red bumps,Crusting,Discharge,Itching,No,Pyoderma
+Cattle,Fever,Listlessness,Loss of appetite,Reduced milk,Cough,Yes,Tuberculosis
+Cattle,Lameness,Joint swelling,Heat around joints,Pain,Reluctance to move,No,Arthritis
+Cattle,Diarrhea,Blood in stool,Fever,Weight loss,Dehydration,Yes,Viral Diarrhea
+Cattle,Red nodules,Ulcers,Mouth sores,Drooling,Loss of appetite,No,Foot and Mouth Disease
+Cattle,Nasal discharge,Cough,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Cattle,Yellow eyes,Yellow skin,Lethargy,Anorexia,Pale mucous,Yes,Jaundice
+Cattle,Pale mucous,Weakness,Lethargy,Reduced milk,Tachycardia,Yes,Anemia
+Cattle,Swelling in udder,Heat in udder,Hard udder,Milk clots,Fever,No,Mastitis
+Cattle,Inability to rise,Paralysis,Loss of sensation,Muscle weakness,Stiffness,Yes,Spinal Cord Disease
+Cattle,Diarrhea,Vomiting,Abdominal pain,Weight loss,Loss of appetite,No,Gastroenteritis
+Horse,Cough,Nasal discharge,Fever,Loss of appetite,Lethargy,No,Respiratory Infection
+Horse,Lameness,Joint swelling,Heat around joints,Pain,Stiffness,No,Arthritis
+Horse,Diarrhea,Abdominal pain,Dehydration,Weight loss,Lethargy,No,Colitis
+Horse,Yellow mucous,Yellow skin,Lethargy,Reduced feed intake,Pale stool,Yes,Jaundice
+Horse,Itching,Red skin,Hair loss,Scaling,Excoriation,No,Skin Infection
+Horse,Nasal discharge,Fever,Facial swelling,Difficulty eating,Drooling,No,Strangles
+Horse,Paralysis,Loss of sensation,Muscle weakness,Inability to move,Behavioral changes,Yes,Neurological Disease
+Horse,Hoof abscess,Lameness,Pain,Heat in hoof,Swelling,No,Hoof Disease
+Horse,Colic symptoms,Abdominal pain,Rolling,Loss of appetite,Lethargy,No,Gastrointestinal Disease
+Horse,Anorexia,Lethargy,Weight loss,Poor coat,Edema,Yes,Malnutrition
+Snake,Regurgitation,Loss of appetite,Lethargy,Weight loss,Abnormal behavior,No,Digestive Issue
+Snake,Respiratory wheezing,Difficulty breathing,Mucus discharge,Open mouth breathing,Lethargy,No,Respiratory Infection
+Snake,Swelling,Bruising,Inability to move,Pain,Discoloration,No,Trauma
+Snake,Lethargy,Loss of appetite,Weight loss,Dull appearance,Reduced activity,No,Parasitic Infection
+Snake,Mouth rot,Discoloration,Difficulty eating,Discharge,Swelling,No,Mouth Infection
+Bird,Difficulty breathing,Wheezing,Ruffled feathers,Lethargy,Anorexia,No,Respiratory Disease
+Bird,Ruffled feathers,Lethargy,Anorexia,Weight loss,Discharge,No,Flu
+Bird,Lameness,Swelling,Pain,Inability to perch,Dragging leg,No,Leg Fracture
+Bird,Eye discharge,Swelling,Redness,Crusting,Difficulty opening,No,Eye Infection
+Bird,Diarrhea,Discolored droppings,Dehydration,Weight loss,Lethargy,No,Gastrointestinal Disease
+Pig,Fever,Loss of appetite,Lethargy,Cough,Respiratory distress,Yes,Respiratory Disease
+Pig,Diarrhea,Vomiting,Dehydration,Weight loss,Lethargy,Yes,Swine Fever
+Pig,Itching,Red skin,Hair loss,Scabbing,Excoriation,No,Mange
+Pig,Lameness,Joint swelling,Pain,Reluctance to move,Stiffness,No,Arthritis
+Pig,Abortion,Fever,Loss of appetite,Lethargy,Vaginal discharge,Yes,Reproductive Disease
+Sheep,Cough,Nasal discharge,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Sheep,Lameness,Joint swelling,Pain,Stiffness,Reluctance to walk,No,Arthritis
+Sheep,Diarrhea,Weight loss,Abdominal pain,Dehydration,Lethargy,No,Gastroenteritis
+Sheep,Itching,Red skin,Hair loss,Scaling,Crusting,No,Skin Infection
+Sheep,Difficulty breathing,Cough,Lethargy,Loss of appetite,Fever,No,Pneumonia
+Goat,Cough,Nasal discharge,Fever,Lethargy,Loss of appetite,No,Respiratory Infection
+Goat,Diarrhea,Abdominal pain,Weight loss,Dehydration,Lethargy,No,Gastroenteritis
+Goat,Lameness,Joint swelling,Pain,Heat around joint,Stiffness,No,Arthritis
+Goat,Itching,Red skin,Hair loss,Scaling,Excoriation,No,Skin Infection
+Goat,Mastitis,Hard udder,Heat in udder,Milk clots,Pain,No,Udder Disease
+Rabbit,Diarrhea,Loss of appetite,Lethargy,Weight loss,Abdominal pain,No,Gastroenteritis
+Rabbit,Respiratory wheezing,Difficulty breathing,Nasal discharge,Sneezing,Lethargy,No,Respiratory Infection
+Rabbit,Lethargy,Anorexia,Weight loss,Rough coat,Dehydration,No,Parasitic Infection
+Rabbit,Eye discharge,Swelling,Redness,Crusting,Difficulty opening,No,Eye Infection
+Rabbit,Limping,Joint pain,Swelling,Reluctance to move,Pain,No,Joint Disease
+Dog,High fever,Severe lethargy,Severe vomiting,Profuse bloody diarrhea,Severe dehydration,Yes,Parvovirus
+Dog,Persistent cough,Thick nasal discharge,High fever,Complete anorexia,Severe lethargy,Yes,Distemper
+Dog,Severe itching,Intense redness,Patchy hair loss,Thick crusting,Severe bleeding,No,Mange
+Cat,High fever,Complete anorexia,Severe lethargy,Severe vomiting,Bloody diarrhea,Yes,Leukemia
+Cat,Severe itching,Intense redness,Significant hair loss,Thick scaling,Excoriation,No,Ringworm
+Cattle,Severe fever,Complete anorexia,Severe lethargy,Severe cough,Profuse nasal discharge,Yes,Tuberculosis
+Cattle,Severe lameness,Extreme pain,Severe joint swelling,Inability to stand,Severe heat,Yes,Severe Arthritis
+Horse,Severe cough,Profuse nasal discharge,High fever,Complete anorexia,Severe lethargy,No,Influenza
+Horse,Severe itching,Intense redness,Significant hair loss,Severe scaling,Excoriation,No,Skin Disease
+Pig,High fever,Complete anorexia,Severe lethargy,Severe cough,Respiratory distress,Yes,Fever
+Sheep,Severe cough,Profuse nasal discharge,High fever,Complete anorexia,Severe lethargy,No,Severe Respiratory
+Goat,Severe diarrhea,Severe pain,Extreme weight loss,Severe dehydration,Complete anorexia,No,Severe Gastroenteritis
+Dog,Mild itching,Slight redness,Minimal hair loss,Slight scaling,No bleeding,No,Mild Skin Condition
+Dog,Mild cough,Slight discharge,Low fever,Mild anorexia,Mild lethargy,No,Mild Respiratory
+Cat,Mild itching,Slight redness,Minimal hair loss,Slight scaling,No excoriation,No,Mild Skin Condition
+Cattle,Mild cough,Slight discharge,Low fever,Mild anorexia,Mild lethargy,No,Mild Respiratory
+Horse,Mild lameness,Slight swelling,Mild pain,Slight heat,Mild stiffness,No,Mild Joint Condition
+Pig,Mild itching,Slight redness,Minimal hair loss,Slight crusting,No bleeding,No,Mild Skin Condition
+Sheep,Mild diarrhea,Slight pain,Mild weight loss,Mild dehydration,Mild anorexia,No,Mild Gastroenteritis
+Goat,Mild cough,Slight discharge,Low fever,Mild anorexia,Mild lethargy,No,Mild Respiratory
+Rabbit,Mild diarrhea,Slight anorexia,Mild lethargy,Slight weight loss,Mild discomfort,No,Mild Gastroenteritis
+Bird,Mild ruffled feathers,Slight lethargy,Mild anorexia,Slight weight loss,Mild discharge,No,Mild Respiratory
+Dog,Moderate itching,Moderate redness,Moderate hair loss,Moderate scaling,Moderate bleeding,No,Moderate Skin Disease
+Dog,Moderate cough,Moderate discharge,Moderate fever,Moderate anorexia,Moderate lethargy,No,Moderate Respiratory
+Cat,Moderate itching,Moderate redness,Moderate hair loss,Moderate scaling,Moderate excoriation,No,Moderate Skin Disease
+Cattle,Moderate cough,Moderate discharge,Moderate fever,Moderate anorexia,Moderate lethargy,No,Moderate Respiratory
+Horse,Moderate lameness,Moderate swelling,Moderate pain,Moderate heat,Moderate stiffness,No,Moderate Joint Disease
+Pig,Moderate itching,Moderate redness,Moderate hair loss,Moderate crusting,Moderate bleeding,No,Moderate Skin Disease
+Sheep,Moderate diarrhea,Moderate pain,Moderate weight loss,Moderate dehydration,Moderate anorexia,No,Moderate Gastroenteritis
+Goat,Moderate cough,Moderate discharge,Moderate fever,Moderate anorexia,Moderate lethargy,No,Moderate Respiratory
+Rabbit,Moderate diarrhea,Moderate anorexia,Moderate lethargy,Moderate weight loss,Moderate discomfort,No,Moderate Gastroenteritis
+Bird,Moderate ruffled feathers,Moderate lethargy,Moderate anorexia,Moderate weight loss,Moderate discharge,No,Moderate Respiratory
+Dog,Copper toxicity,Jaundice,Liver damage,Hemolysis,Organ dysfunction,Yes,Copper Toxicity
+Dog,Pale mucous,Weakness,Fatigue,Rapid breathing,Pale skin,Yes,Anemia
+Dog,Difficulty swallowing,Throat pain,Mouth ulcers,Difficulty eating,Fever,No,Throat Infection
+Dog,Loss of coordination,Seizures,Behavioral changes,Paralysis,Tremors,Yes,Neurological Disease
+Cat,Copper toxicity,Yellow skin,Liver damage,Anemia,Organ dysfunction,Yes,Copper Toxicity
+Cat,Pale mucous,Weakness,Lethargy,Rapid breathing,Pale eyes,Yes,Anemia
+Cat,Difficulty swallowing,Throat pain,Mouth ulcers,Difficulty eating,Fever,No,Throat Infection
+Cattle,Copper toxicity,Jaundice,Liver damage,Anemia,Weight loss,Yes,Copper Toxicity
+Cattle,Pale mucous,Weakness,Lethargy,Reduced milk,Tachycardia,Yes,Anemia
+Horse,Copper toxicity,Yellow skin,Liver damage,Anemia,Weight loss,Yes,Copper Toxicity
+Horse,Pale mucous,Weakness,Lethargy,Poor performance,Pale gums,Yes,Anemia
+Pig,Copper toxicity,Jaundice,Liver damage,Anemia,Weight loss,Yes,Copper Toxicity
+Sheep,Copper toxicity,Yellow skin,Liver damage,Anemia,Weight loss,Yes,Copper Toxicity
+Goat,Copper toxicity,Yellow skin,Liver damage,Anemia,Weight loss,Yes,Copper Toxicity
+Dog,Eye discharge,Redness,Swelling,Squinting,Tearing,No,Conjunctivitis
+Dog,Seizures,Loss of consciousness,Muscle rigidity,Behavioral changes,Trauma,Yes,Epilepsy
+Dog,Difficulty urinating,Bloody urine,Urinary frequency,Pain,Lethargy,No,Urinary Tract Infection
+Dog,Red skin,Pustules,Crusting,Itching,Discharge,No,Bacterial Skin Infection
+Dog,Pale gums,Irregular heartbeat,Exercise intolerance,Lethargy,Coughing,Yes,Heart Failure
+Cat,Eye discharge,Redness,Swelling,Squinting,Tearing,No,Conjunctivitis
+Cat,Difficulty urinating,Bloody urine,Urinary frequency,Pain,Lethargy,No,UTI
+Cat,Seizures,Loss of consciousness,Behavioral changes,Muscle rigidity,Trauma,Yes,Epilepsy
+Cat,Hyperthyroidism,Weight loss,Increased appetite,Hyperactivity,Nervousness,No,Hyperthyroidism
+Cattle,Eye discharge,Redness,Swelling,Pain,Tearing,No,Conjunctivitis
+Cattle,Irregular heartbeat,Exercise intolerance,Lethargy,Pale mucous,Rapid heart rate,Yes,Heart Disease
+Cattle,Sudden death,Muscle rigidity,Bloating,Lameness,Fever,Yes,Blackleg Disease
+Horse,Eye discharge,Redness,Swelling,Pain,Tearing,No,Conjunctivitis
+Horse,Irregular heartbeat,Exercise intolerance,Lethargy,Pale mucous,Rapid heartbeat,Yes,Cardiac Disease
+Pig,Skin redness,Pustules,Crusting,Itching,Discharge,No,Skin Infection
+Sheep,Eye discharge,Redness,Swelling,Tearing,Pain,No,Conjunctivitis
+Sheep,Irregular heartbeat,Exercise intolerance,Lethargy,Pale mucous,Rapid heartbeat,Yes,Cardiac Disease
+Goat,Eye discharge,Redness,Swelling,Tearing,Pain,No,Conjunctivitis
+Goat,Udder swelling,Heat,Clots in milk,Pain,Fever,No,Mastitis
+Rabbit,Eye discharge,Redness,Swelling,Tearing,Pain,No,Conjunctivitis
+Bird,Eye swelling,Discharge,Redness,Crusting,Difficulty opening,No,Eye Disease
+Dog,Fungal infection,Circular lesions,Scaling,Hair loss,Clear center,No,Fungal Skin Disease
+Dog,Pale appearance,Lethargy,Weakness,Pale gums,Poor appetite,Yes,Severe Anemia
+Dog,Yellow appearance,Pale stool,Dark urine,Abdominal pain,Lethargy,Yes,Liver Disease
+Cat,Fungal infection,Circular lesions,Scaling,Hair loss,Clear center,No,Fungal Disease
+Cat,Yellow appearance,Pale stool,Dark urine,Abdominal pain,Lethargy,Yes,Liver Disease
+Cattle,Fungal infection,Circular lesions,Scaling,Hair loss,Itching,No,Fungal Disease
+Horse,Fungal infection,Circular lesions,Scaling,Hair loss,Itching,No,Fungal Disease
+Pig,Fungal infection,Circular lesions,Scaling,Hair loss,Itching,No,Fungal Disease
+Sheep,Fungal infection,Circular lesions,Scaling,Hair loss,Itching,No,Fungal Disease
+Goat,Fungal infection,Circular lesions,Scaling,Hair loss,Itching,No,Fungal Disease
+Rabbit,Fungal infection,Circular lesions,Scaling,Hair loss,Itching,No,Fungal Disease
+Dog,Severe trauma,Open wound,Bleeding,Exposed tissue,Infection risk,No,Open Wound
+Dog,Heat damage,Lethargy,Panting,Drooling,Weakness,Yes,Heat Stroke
+Dog,Freezing damage,Shivering,Lethargy,Pale extremities,Unconsciousness,Yes,Hypothermia
+Dog,Chemical burn,Skin damage,Redness,Pain,Lethargy,No,Chemical Burn
+Dog,Poison ingestion,Vomiting,Seizures,Lethargy,Tremors,Yes,Poisoning
+Cat,Severe trauma,Open wound,Bleeding,Exposed tissue,Infection risk,No,Wound
+Cat,Heat damage,Lethargy,Panting,Drooling,Weakness,Yes,Heat Stroke
+Cat,Freezing damage,Shivering,Lethargy,Pale extremities,Weakness,Yes,Hypothermia
+Cattle,Severe trauma,Open wound,Bleeding,Exposed tissue,Limping,No,Wound
+Cattle,Heat stress,Lethargy,Reduced milk,Rapid breathing,Weakness,Yes,Heat Stress
+Horse,Severe trauma,Open wound,Bleeding,Exposed tissue,Lameness,No,Wound
+Horse,Heat exhaustion,Lethargy,Heavy sweating,Weakness,Rapid heart,Yes,Heat Exhaustion
+Pig,Severe trauma,Open wound,Bleeding,Exposed tissue,Pain,No,Wound
+Sheep,Severe trauma,Open wound,Bleeding,Exposed tissue,Pain,No,Wound
+Goat,Severe trauma,Open wound,Bleeding,Exposed tissue,Pain,No,Wound
+Rabbit,Severe trauma,Open wound,Bleeding,Exposed tissue,Shock,No,Rabbit Wound
+Bird,Severe trauma,Wing damage,Bleeding,Pain,Inability to fly,No,Trauma
+Dog,Pancreatitis,Abdominal pain,Vomiting,Diarrhea,Lethargy,No,Pancreatitis
+Dog,Kidney failure,Increased urination,Increased thirst,Weight loss,Uremia,Yes,Kidney Disease
+Dog,Liver cirrhosis,Jaundice,Lethargy,Anorexia,Weight loss,Yes,Liver Cirrhosis
+Dog,Chronic infection,Fever,Lethargy,Weight loss,Discharge,No,Chronic Infection
+Cat,Pancreatitis,Abdominal pain,Vomiting,Diarrhea,Lethargy,No,Pancreatitis
+Cat,Kidney failure,Increased urination,Increased thirst,Weight loss,Uremia,Yes,Kidney Disease
+Cat,Liver disease,Jaundice,Lethargy,Anorexia,Weight loss,Yes,Liver Disease
+Cattle,Mastitis,Hard udder,Heat,Clots in milk,Fever,No,Mastitis
+Cattle,Ketosis,Lethargy,Loss of appetite,Weight loss,Acetone breath,No,Ketosis
+Cattle,Milk fever,Lethargy,Weakness,Inability to stand,Muscle tremors,Yes,Milk Fever
+Horse,Colic,Abdominal pain,Restlessness,Rolling,Sweating,Yes,Colic
+Horse,Laminitis,Lameness,Pain,Reluctance to move,Hoof heat,No,Laminitis
+Horse,Heaves,Chronic cough,Difficulty breathing,Nasal discharge,Lethargy,No,Heaves
+Pig,Swine dysentery,Bloody diarrhea,Lethargy,Weight loss,Dehydration,Yes,Dysentery
+Sheep,Foot rot,Lameness,Hoof damage,Pain,Swelling,No,Foot Rot
+Goat,Foot rot,Lameness,Hoof damage,Pain,Swelling,No,Foot Rot

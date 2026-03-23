@@ -1,0 +1,81 @@
+AnimalName,symptoms1,symptoms2,symptoms3,symptoms4,symptoms5,Dangerous,Disease
+Dog,Lethargy,Loss of appetite,Vomiting,Weight loss,Pale gums,Yes,Anemia
+Dog,Excessive thirst,Frequent urination,Weight loss,Lethargy,Sweet smelling breath,Yes,Diabetes
+Dog,Coughing,Difficulty breathing,Lethargy,Poor appetite,Weakness,Yes,Pneumonia
+Dog,Vomiting,Diarrhea,Lethargy,Loss of appetite,Abdominal pain,Yes,Gastroenteritis
+Dog,Limping,Pain in joints,Swelling,Stiffness,Reluctance to move,Yes,Arthritis
+Dog,Hair loss,Itching,Red skin,Scabs,Odor,Yes,Mange
+Dog,Fever,Swollen lymph nodes,Lethargy,Loss of appetite,Weight loss,Yes,Feline Leukemia
+Dog,Weakness,Weight loss,Loss of appetite,Vomiting,Yellow gums,Yes,Kidney Disease
+Dog,Excessive drooling,Difficulty swallowing,Loss of appetite,Fever,Lethargy,Yes,Mouth Infection
+Dog,Difficulty breathing,Coughing,Blue gums,Lethargy,Weakness,Yes,Heart Failure
+Dog,Incoordination,Tremors,Confusion,Lethargy,Seizures,Yes,Brain Injury
+Dog,Excessive scratching,Hair loss,Red patches,Odor,Scabs,Yes,Skin Infection
+Dog,Vomiting,Diarrhea,Lethargy,Refusal to eat,Abdominal distension,Yes,Intestinal Obstruction
+Dog,Bleeding from gums,Bad breath,Loose teeth,Difficulty eating,Drooling,Yes,Periodontal Disease
+Dog,Swelling of face,Difficulty breathing,Drooling,Itching,Hives,Yes,Allergic Reaction
+Dog,Fever,Coughing,Nasal discharge,Sneezing,Lethargy,Yes,Respiratory Infection
+Dog,Seizures,Tremors,Confusion,Loss of consciousness,Stiffness,Yes,Epilepsy
+Dog,Continuous scratching,Hair loss,Red inflamed skin,Discharge from ears,Odor,Yes,Ear Infection
+Dog,Vomiting blood,Black tarry stool,Pale gums,Lethargy,Weakness,Yes,Gastrointestinal Bleeding
+Dog,Swollen joints,Limping,Fever,Lethargy,Loss of appetite,Yes,Joint Inflammation
+cat,Fever,Loss of appetite,Lethargy,Vomiting,Diarrhea,Yes,Upper Respiratory Infection
+cat,Excessive drooling,Difficulty eating,Bad breath,Loss of appetite,Difficulty swallowing,Yes,Dental Disease
+cat,Vomiting,Loss of appetite,Lethargy,Weight loss,Drinking excessively,Yes,Kidney Disease
+cat,Difficulty urinating,Straining,Blood in urine,Crying,Urinating outside box,Yes,Urinary Tract Infection
+cat,Excessive grooming,Hair loss,Red skin,Itching,Scales,Yes,Skin Conditions
+cat,Coughing,Difficulty breathing,Lethargy,Fever,Loss of appetite,Yes,Feline Asthma
+cat,Vomiting,Loss of appetite,Lethargy,Weight loss,Constipation,Yes,Hyperthyroidism
+cat,Swelling around eye,Discharge from eye,Redness,Squinting,Tearing,Yes,Conjunctivitis
+cat,Stumbling,Weakness,Loss of coordination,Lethargy,Confusion,Yes,Neurological Disorder
+cat,Excessive thirst,Frequent urination,Weight loss,Lethargy,Sweet breath,Yes,Diabetes in Cats
+Dog,Pale mucous membranes,Weakness,Lethargy,Loss of appetite,Vomiting,Yes,Blood Loss
+Dog,Sudden lameness,Crying in pain,Swelling,Reluctance to bear weight,Limping,Yes,Ligament Injury
+Dog,Diarrhea,Loss of appetite,Fever,Lethargy,Abdominal pain,Yes,Colitis
+Dog,Excessive thirst,Frequent urination,Lethargy,Loss of appetite,Weight loss,Yes,Addisons Disease
+Dog,Circling,Head tilt,Loss of balance,Nausea,Vomiting,Yes,Vestibular Disease
+Dog,Sneezing,Nasal discharge,Coughing,Lethargy,Loss of appetite,Yes,Sinusitis
+Dog,Vomiting,Diarrhea,Loss of appetite,Lethargy,Dehydration,Yes,Food Poisoning
+Dog,Difficulty defecating,Straining,Lethargy,Loss of appetite,Abdominal pain,Yes,Constipation
+Dog,Bumps on skin,Ulcers,Hair loss,Itching,Discharge,Yes,Skin Tumors
+Dog,Excessive barking,Restlessness,Pacing,Destructive behavior,Urinating indoors,Yes,Anxiety Disorder
+cat,Vomiting,Loss of appetite,Lethargy,Weight loss,Constipation,Yes,Intestinal Blockage
+cat,Excessive scratching,Hair loss,Red areas,Flaking,Odor,Yes,Flea Allergy
+cat,Difficulty breathing,Coughing,Blue lips,Lethargy,Weakness,Yes,Pulmonary Edema
+cat,Loss of appetite,Vomiting,Lethargy,Yellow eyes,Yellow gums,Yes,Feline Hepatitis
+cat,Swelling of legs,Difficulty walking,Limping,Pain,Reluctance to move,Yes,Lymphedema
+cat,Excessive drooling,Difficulty eating,Wounds in mouth,Bad smell,Loss of appetite,Yes,Stomatitis
+cat,Fever,Swollen joints,Lethargy,Loss of appetite,Limping,Yes,Feline Arthritis
+cat,Skin crusting,Hair loss,Red inflamed areas,Itching,Scabs,Yes,Ringworm in Cats
+cat,Difficulty jumping,Limping,Reluctance to move,Pain in back,Weakness,Yes,Spinal Injury
+cat,Excessive grooming,Bald patches,Red skin,Itching,Scales,Yes,Allergic Dermatitis
+Dog,Drooling,Difficulty eating,Halitosis,Loose teeth,Gum bleeding,Yes,Tartar Buildup
+Dog,Excessive panting,Lethargy,Loss of appetite,Blue gums,Coughing,Yes,Heat Stroke
+Dog,Stumbling,Incoordination,Confusion,Head tilt,Tremors,Yes,Cerebellar Disease
+Dog,Swollen paws,Lethargy,Loss of appetite,Fever,Limping,Yes,Paw Pad Infection
+Dog,Excessive licking,Hair loss,Red areas,Itching,Wounds,Yes,Lick Granuloma
+Dog,Squinting,Tearing,Redness,Discharge,Pain,Yes,Eye Infection
+Dog,Excessive drinking,Frequent urination,Lethargy,Loss of appetite,Weight loss,Yes,Cushing Syndrome
+Dog,Muscle tremors,Weakness,Loss of appetite,Lethargy,Fever,Yes,Myositis
+Dog,Skin bumps,Hair loss,Itching,Redness,Discharge,Yes,Fungal Infection
+Dog,Difficulty chewing,Loss of appetite,Drooling,Facial swelling,Pain,Yes,Jaw Fracture
+cat,Sneezing,Nasal discharge,Eye discharge,Fever,Lethargy,Yes,Feline Rhinitis
+cat,Loss of appetite,Vomiting,Diarrhea,Lethargy,Weight loss,Yes,Feline Pancreatitis
+cat,Tremors,Muscle rigidity,Fever,Vomiting,Lethargy,Yes,Tetanus
+cat,Excessive meowing,Restlessness,Pacing,Disorientation,Aggression,Yes,Cognitive Dysfunction
+cat,Bleeding from nose,Nasal swelling,Discharge,Difficulty breathing,Sneezing,Yes,Nasal Polyp
+cat,Limping,Pain,Reluctance to use leg,Swelling,Fever,Yes,Bone Infection
+cat,Excessive urination,Excessive thirst,Weight loss,Lethargy,Weakness,Yes,Hyperthyroidism in Cats
+cat,Vomiting,Diarrhea,Loss of appetite,Lethargy,Abdominal pain,Yes,Feline IBS
+cat,Hair loss,Red skin,Itching,Scabs,Nodules,Yes,Feline Mycosis
+cat,Coughing,Wheezing,Difficulty breathing,Lethargy,Loss of appetite,Yes,Feline Chronic Bronchitis
+Dog,Bleeding from ears,Ear discharge,Odor,Head shaking,Lethargy,Yes,Ear Hematoma
+Dog,Loss of appetite,Vomiting,Diarrhea,Abdominal pain,Lethargy,Yes,Pancreatitis
+Dog,Difficulty urinating,Straining,Frequent urination,Crying,Blood in urine,Yes,Urinary Calculi
+Dog,Hair loss,Itching,Red patches,Scaling,Odor,Yes,Seborrhea
+Dog,Excessive scratching,Red areas,Hair loss,Crust formation,Bleeding,Yes,Pyoderma
+Dog,Swelling around eyes,Tearing,Discharge,Squinting,Redness,Yes,Keratitis
+Dog,Excessive panting,Restlessness,Pacing,Difficulty sleeping,Lethargy,Yes,Respiratory Distress
+Dog,Difficulty swallowing,Vomiting,Loss of appetite,Drooling,Lethargy,Yes,Esophagitis
+Dog,Pale mucous membranes,Lethargy,Weakness,Loss of appetite,Rapid heart rate,Yes,Hemorrhage
+Dog,Excessive thirst,Excessive urination,Lethargy,Weakness,Loss of appetite,Yes,Diabetes Insipidus

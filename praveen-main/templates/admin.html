@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Animal Disease Prediction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px 0;
+        }
+        .navbar {
+            background: rgba(255, 255, 255, 0.95) !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 24px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .admin-container {
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .admin-header {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+        .admin-header h1 {
+            color: #333;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .admin-header p {
+            color: #666;
+            font-size: 16px;
+        }
+        .section-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+        .section-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .table {
+            margin-bottom: 0;
+        }
+        .table thead {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .table tbody tr:hover {
+            background-color: #f8f9ff;
+        }
+        .badge-online {
+            background: #28a745;
+            padding: 8px 12px;
+            border-radius: 20px;
+            color: white;
+        }
+        .badge-offline {
+            background: #6c757d;
+            padding: 8px 12px;
+            border-radius: 20px;
+            color: white;
+        }
+        .badge-logout {
+            background: #dc3545;
+            padding: 8px 12px;
+            border-radius: 20px;
+            color: white;
+        }
+        .btn-logout {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            color: white;
+            font-weight: 600;
+            border-radius: 10px;
+            padding: 10px 20px;
+        }
+        .btn-logout:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+            color: white;
+        }
+        .btn-home {
+            background: #6c757d;
+            border: none;
+            color: white;
+            font-weight: 600;
+            border-radius: 10px;
+            padding: 10px 20px;
+            margin-right: 10px;
+        }
+        .btn-home:hover {
+            background: #5a6268;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+        .empty-state i {
+            font-size: 48px;
+            color: #ddd;
+            margin-bottom: 15px;
+        }
+        .btn-group-custom {
+            margin-bottom: 20px;
+        }
+        .stat-card {
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            transition: transform 0.3s;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        .stat-card h3 {
+            font-size: 36px;
+            font-weight: 700;
+            margin: 0;
+        }
+        .stat-card p {
+            margin: 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .stat-blue {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .stat-green {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+        }
+        .stat-orange {
+            background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+        }
+        .stat-red {
+            background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+        }
+        .stat-purple {
+            background: linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%);
+        }
+        .action-btn {
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin: 2px;
+            font-size: 12px;
+        }
+        .login-count {
+            font-weight: bold;
+            color: #667eea;
+        }
+        .nav-tabs .nav-link {
+            color: #495057;
+            font-weight: 600;
+        }
+        .nav-tabs .nav-link.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+        }
+        .tab-content {
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-light sticky-top">
+        <div class="container-fluid">
+            <span class="navbar-brand">
+                <i class="fas fa-shield-alt"></i> Admin Dashboard
+            </span>
+            <div>
+                <span class="badge bg-danger me-2">Admin: {{ current_user }}</span>
+                <a href="{{ url_for('home') }}" class="btn btn-sm btn-outline-primary">Back to Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="admin-container">
+        <div class="admin-header">
+            <h1><i class="fas fa-cogs"></i> Admin Control Panel</h1>
+            <p>Manage users, view login history, active sessions, and system information</p>
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="section-card">
+            <h2 class="section-title"><i class="fas fa-chart-line me-2"></i>Dashboard Statistics</h2>
+            <div class="row">
+                <div class="col-md-2">
+                    <div class="stat-card stat-blue">
+                        <h3>{{ users|length }}</h3>
+                        <p>Total Users</p>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="stat-card stat-green">
+                        <h3>{{ active_sessions|length }}</h3>
+                        <p>Online Now</p>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="stat-card stat-orange">
+                        <h3>{{ (users|length) - (active_sessions|length) }}</h3>
+                        <p>Offline Users</p>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="stat-card stat-red">
+                        <h3>{{ total_logins }}</h3>
+                        <p>Total Logins</p>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="stat-card stat-purple">
+                        <h3>{{ unique_users }}</h3>
+                        <p>Unique Users</p>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="stat-card stat-blue">
+                        <h3>1</h3>
+                        <p>Admin</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabs for different sections -->
+        <div class="section-card">
+            <ul class="nav nav-tabs" id="adminTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="active-tab" data-bs-toggle="tab" data-bs-target="#active" type="button" role="tab">
+                        <i class="fas fa-users-online me-1"></i> Currently Logged In
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="history-tab" data-bs-toggle="tab" data-bs-target="#history" type="button" role="tab">
+                        <i class="fas fa-history me-1"></i> Login History
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="users-tab" data-bs-toggle="tab" data-bs-target="#users" type="button" role="tab">
+                        <i class="fas fa-users me-1"></i> All Users
+                    </button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="adminTabsContent">
+                <!-- Active Sessions Tab -->
+                <div class="tab-pane fade show active" id="active" role="tabpanel">
+                    <h4 class="mt-3"><i class="fas fa-user-clock me-2"></i>Currently Logged In Users</h4>
+                    {% if active_sessions %}
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Username</th>
+                                        <th>Full Name</th>
+                                        <th>Email Address</th>
+                                        <th>Login Time</th>
+                                        <th>IP Address</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for username, details in active_sessions.items() %}
+                                    <tr>
+                                        <td><strong>{{ username }}</strong></td>
+                                        <td>{{ details.full_name }}</td>
+                                        <td>
+                                            <i class="fas fa-envelope me-2" style="color: #667eea;"></i>
+                                            {{ details.email }}
+                                        </td>
+                                        <td>
+                                            <i class="fas fa-clock me-2" style="color: #ffc107;"></i>
+                                            {{ details.login_time }}
+                                        </td>
+                                        <td>
+                                            <i class="fas fa-globe me-2" style="color: #17a2b8;"></i>
+                                            {{ details.ip_address if details.ip_address else 'Unknown' }}
+                                        </td>
+                                        <td>
+                                            <span class="badge-online">
+                                                <i class="fas fa-circle me-1" style="font-size: 8px;"></i> Online
+                                            </span>
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    {% else %}
+                        <div class="empty-state">
+                            <i class="fas fa-user-slash"></i>
+                            <p>No users currently logged in</p>
+                        </div>
+                    {% endif %}
+                </div>
+
+                <!-- Login History Tab -->
+                <div class="tab-pane fade" id="history" role="tabpanel">
+                    <h4 class="mt-3"><i class="fas fa-list-alt me-2"></i>Recent Login/Logout Activity</h4>
+                    {% if login_history %}
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Username</th>
+                                        <th>Full Name</th>
+                                        <th>Email</th>
+                                        <th>Action</th>
+                                        <th>Time</th>
+                                        <th>IP Address</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for record in login_history %}
+                                    <tr>
+                                        <td><strong>{{ record.username }}</strong></td>
+                                        <td>{{ record.full_name }}</td>
+                                        <td>{{ record.email }}</td>
+                                        <td>
+                                            {% if record.action == 'login' %}
+                                                <span class="badge-online">
+                                                    <i class="fas fa-sign-in-alt me-1"></i> Login
+                                                </span>
+                                            {% elif record.action == 'logout' %}
+                                                <span class="badge-logout">
+                                                    <i class="fas fa-sign-out-alt me-1"></i> Logout
+                                                </span>
+                                            {% endif %}
+                                        </td>
+                                        <td>
+                                            <i class="fas fa-clock me-2" style="color: #ffc107;"></i>
+                                            {{ record.login_time if record.action == 'login' else record.logout_time }}
+                                        </td>
+                                        <td>
+                                            <i class="fas fa-globe me-2" style="color: #17a2b8;"></i>
+                                            {{ record.ip_address if record.ip_address else 'Unknown' }}
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    {% else %}
+                        <div class="empty-state">
+                            <i class="fas fa-history"></i>
+                            <p>No login history found</p>
+                        </div>
+                    {% endif %}
+                </div>
+
+                <!-- All Users Tab -->
+                <div class="tab-pane fade" id="users" role="tabpanel">
+                    <h4 class="mt-3"><i class="fas fa-users-cog me-2"></i>All Registered Users</h4>
+                    {% if users %}
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Username</th>
+                                        <th>Full Name</th>
+                                        <th>Email Address</th>
+                                        <th>Account Created</th>
+                                        <th>Login Count</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for username, user_details in users.items() %}
+                                    <tr>
+                                        <td>
+                                            <strong>{{ username }}</strong>
+                                            {% if username == 'admin' %}
+                                                <span class="badge bg-danger ms-2">ADMIN</span>
+                                            {% endif %}
+                                        </td>
+                                        <td>{{ user_details.full_name }}</td>
+                                        <td>
+                                            <i class="fas fa-envelope me-2" style="color: #667eea;"></i>
+                                            {{ user_details.email }}
+                                        </td>
+                                        <td>
+                                            <i class="fas fa-calendar me-2" style="color: #28a745;"></i>
+                                            {{ user_details.created_at[:10] if user_details.created_at else 'N/A' }}
+                                        </td>
+                                        <td>
+                                            <span class="login-count">{{ user_login_counts[username] if username in user_login_counts else 0 }}</span>
+                                        </td>
+                                        <td>
+                                            {% if username in active_sessions %}
+                                                <span class="badge-online">
+                                                    <i class="fas fa-circle me-1" style="font-size: 8px;"></i> Online
+                                                </span>
+                                            {% else %}
+                                                <span class="badge-offline">
+                                                    <i class="fas fa-circle me-1" style="font-size: 8px;"></i> Offline
+                                                </span>
+                                            {% endif %}
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    {% else %}
+                        <div class="empty-state">
+                            <i class="fas fa-user-secret"></i>
+                            <p>No registered users found</p>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <!-- Actions Section -->
+        <div class="section-card">
+            <h2 class="section-title"><i class="fas fa-cog me-2"></i>Admin Actions</h2>
+            <div class="btn-group-custom">
+                <a href="{{ url_for('home') }}" class="btn btn-home">
+                    <i class="fas fa-home me-2"></i>Go to Home
+                </a>
+                <a href="{{ url_for('logout') }}" class="btn btn-logout">
+                    <i class="fas fa-sign-out-alt me-2"></i>Logout
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
